@@ -1,0 +1,1 @@
+(()=>{const fmt=new Intl.DateTimeFormat('es-AR',{timeZone:'America/Argentina/Buenos_Aires',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});const clocks=[...document.querySelectorAll('[data-ba-time]')];function tick(){const t=fmt.format(new Date());clocks.forEach(el=>{el.textContent=t;el.dateTime=t;});}tick();setInterval(tick,1000);})();
